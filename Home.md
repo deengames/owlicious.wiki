@@ -6,3 +6,9 @@
 - **Characters:** kitten, mom cat, Khadija, Khadija's mom, Khadija's dad. Siblings?
 - **Fun:** Lots of interactivity; meta-games (eg. find five blue things).
 
+# Scenes
+
+# Brainstorming
+- Kitten is lost, so the family feeds it milk. The mom cat comes looking for her, so they debate, and eventually return her to her mom.
+- Cat stuck in a tree, they try to help it, someone slips and (almost) falls. Maybe it dies and they're stuck taking care of the kittens, which dad wants to sell off?
+- 
