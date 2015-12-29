@@ -18,7 +18,7 @@
 
 Unique, interesting, riveting characters. Not just boring, generic characters.
 
-- A talking cat. Yes, really. It's like Hobbes, not some alien bakwas or anything like that.
-- The mom. She wears niqab. She used to be a ninja (black belt, 2nd or 3rd degree). She reads Qur'an and stuff. But she also has some comical behaviours, like chopping vegetables with her katanas and semi-disappearing with stealth.
-- Asiya: the young sister (age 4-5) warrior princess. Her super powers include: squeezing into really tiny spots (she's a gymnastics pro), sword-fighting, and baking. And she wears princess dresses. All. The. Time.
-- Dad: he looks like a joker (and he loves kids -- always bringing them balloons and stuff), but he's actually a government agent called in on special missions only.
+- **A talking cat.** Yes, really. It's like Hobbes, not some alien bakwas or anything like that.
+- **The mom.** She wears niqab. She used to be a ninja (black belt, 2nd or 3rd degree). She reads Qur'an and stuff. But she also has some comical behaviours, like chopping vegetables with her katanas and semi-disappearing with stealth.
+- **Asiya:** the young sister (age 4-5) warrior princess. Her super powers include: squeezing into really tiny spots (she's a gymnastics pro), sword-fighting, and baking. And she wears princess dresses. All. The. Time.
+- **Dad:** he looks like a joker (and he loves kids -- always bringing them balloons and stuff), but he's actually a government agent called in on special missions only.
