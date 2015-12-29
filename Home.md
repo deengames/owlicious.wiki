@@ -20,5 +20,5 @@ Unique, interesting, riveting characters. Not just boring, generic characters.
 
 - A talking cat. Yes, really. It's like Hobbes, not some alien bakwas or anything like that.
 - The mom. She wears niqab. She used to be either a secret agent (inventor type), or a ninja (black belt, 2nd or 3rd degree). And she has some hobbies related to her work.
-- Khadija: the young sister (age 4-5). Her super powers include: squeezing into really tiny spots (she's a gymnastics pro), and baking. And she wears princess dresses. All. The. Time.
+- Asiya: the young sister (age 4-5) warrior princess. Her super powers include: squeezing into really tiny spots (she's a gymnastics pro), and baking. And she wears princess dresses. All. The. Time.
 - Dad: he looks plodding, slow, careful, etc. but it's a facade.
