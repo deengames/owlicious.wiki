@@ -2,11 +2,12 @@
 These should take about 15 minutes each to complete. They are not "user-facing stories."
 - [ ] Update the asset-watcher to watch/reload asset-changes only. (Make a tree of files and their `mtime`s; if anything changes, finish updating `mtime`s, then reload all assets.)
 - [ ] Font, prose, backgrounds, and scenes in JSON
-  - [ ] Prose: Edit out "hard" words for kindergarteners like "satiated"
+  - [ ] Prose: Edit out "hard" words for grade ones, and make a list. Currently, this includes:  flaps, silently, provider, prey
   - [ ] Prose: Make sure we use a small but consistent vocabulary
   - [ ] Prose: Verify the form of yaa an-nidaa with Allah's names
   - [x] Find and select a font from Google Fonts
   - [ ] Create background images and placeholder scenes in `Game.json`
+  - [ ] We need a way to tell the user hard words. 
 - [ ] Create images for all text; add it to each scene.
 - [ ] Machine-generate speech for each scene; add it in.
 - [ ] Find and integrate audio for the final page du'a
