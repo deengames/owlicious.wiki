@@ -5,7 +5,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Prose: Edit out "hard" words for kindergarteners like "satiated"
   - [ ] Prose: Make sure we use a small but consistent vocabulary
   - [ ] Prose: Verify the form of yaa an-nidaa with Allah's names
-  - [ ] Find and select a font from Google Fonts
+  - [x] Find and select a font from Google Fonts
   - [ ] Create background images and placeholder scenes in `Game.json`
 - [ ] Create images for all text; add it to each scene.
 - [ ] Machine-generate speech for each scene; add it in.
