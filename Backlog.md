@@ -1,16 +1,29 @@
-# Work To Do
-- [ ] Revise
-- [ ] Edit out "hard" words for kindergarteners like "satiated"
-- [ ] Make sure we use a small but consistent vocabular
-- [ ] Verify the form of yaa an-nidaa with Allah's names
-- [ ] Write draft of educator's guide (content only, no presentation!) compare to existing ones to figure out what goes inside.
+# Work Units
+These should take about 15 minutes each to complete. They are not "user-facing stories."
+- [ ] Update the asset-watcher to watch/reload asset-changes only. (Make a tree of files and their `mtime`s; if anything changes, finish updating `mtime`s, then reload all assets.)
+- [ ] Font, prose, backgrounds, and scenes in JSON
+  - [ ] Prose: Edit out "hard" words for kindergarteners like "satiated"
+  - [ ] Prose: Make sure we use a small but consistent vocabulary
+  - [ ] Prose: Verify the form of yaa an-nidaa with Allah's names
+  - [ ] Find and select a font from Google Fonts
+  - [ ] Create background images and placeholder scenes in `Game.json`
+- [ ] Create images for all text; add it to each scene.
+- [ ] Machine-generate speech for each scene; add it in.
+- [ ] Find and integrate audio for the final page du'a
+- [ ] Add audio for each interactive element
+- [ ] Write draft of educator's guide (content only, no presentation!)
+  - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
 - [ ] Finish and publish v0.1.0
-- [ ] Show it to your comrades and integrate their feedback:
+  - [ ] DG site
+  - [ ] Google Play
+  - [ ] Email shura and ask for feedback
+- [ ] Solicit and integrate feedback from:
   - [ ] Wife
-  - [ ] Imran
+  - [x] Imran
   - [ ] Asad
   - [ ] Saif
 - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
+
 
 # Uncommited: Revise
 - Get the art done properly, ask @silatsaif
