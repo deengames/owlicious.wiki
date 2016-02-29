@@ -4,7 +4,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] Font, prose, backgrounds, and scenes in JSON
   - [x] ~~Prose: Edit out "hard" words for grade ones, and make a list.~~ (Edited out)
   - [ ] Prose: Make sure we use a small but consistent vocabulary
-  - [ ] Prose: Verify the form of yaa an-nidaa with Allah's names
+  - [x] Prose: Verify the form of yaa an-nidaa with Allah's names
   - [x] Find and select a font from Google Fonts
   - [ ] Create background images and placeholder scenes in `Game.json`
   - [x] We need a way to tell the user hard words. 
