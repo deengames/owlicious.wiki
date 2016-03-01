@@ -1,6 +1,6 @@
 # Work Units
 These should take about 15 minutes each to complete. They are not "user-facing stories."
-- [ ] Update the asset-watcher to watch/reload asset-changes only. (Make a tree of files and their `mtime`s; if anything changes, finish updating `mtime`s, then reload all assets.)
+- [x] Update the asset-watcher to watch/reload asset-changes only. (Make a tree of files and their `mtime`s; if anything changes, finish updating `mtime`s, then reload all assets.)
 - [x] Font, prose, backgrounds, and scenes in JSON
   - [x] ~~Prose: Edit out "hard" words for grade ones, and make a list.~~ (Edited out)
   - [x] Prose: Make sure we use a small but consistent vocabulary
