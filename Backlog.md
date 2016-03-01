@@ -9,10 +9,11 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Create background images and placeholder scenes in `Game.json`
   - [x] We need a way to tell the user hard words. 
 - [x] Create images for all text; add it to each scene.
-- [ ] Machine-generate speech for each scene; add it in.
-- [ ] Find and integrate audio for the final page du'a
 - [ ] Add interactive elements (not mini game)
 - [ ] Add audio for each interactive element
+- [ ] Release as v0.1
+- [ ] Machine-generate speech for each scene; add it in.
+- [ ] Find and integrate audio for the final page du'a
 - [ ] Add mini game (break this into stories)
 - [ ] Write draft of educator's guide (content only, no presentation!)
   - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
