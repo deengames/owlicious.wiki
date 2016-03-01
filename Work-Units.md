@@ -10,7 +10,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] We need a way to tell the user hard words. 
 - [x] Create images for all text; add it to each scene.
 - [ ] Add interactive elements (not mini game)
-- [ ] Add audio for each interactive element
+- [ ] Add audio for each interactive element. Try [this site](http://www.text2speech.org/)
 - [ ] Release as v0.1
 - [ ] Machine-generate speech for each scene; add it in.
 - [ ] Find and integrate audio for the final page du'a
