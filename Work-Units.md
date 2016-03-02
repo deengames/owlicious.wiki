@@ -9,14 +9,15 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Create background images and placeholder scenes in `Game.json`
   - [x] We need a way to tell the user hard words. 
 - [x] Create images for all text; add it to each scene.
-- [ ] Add interactive elements (not mini game)
-- [ ] Add audio for each interactive element. Try [this site](http://www.text2speech.org/)
+- [x] Add audio for each slide. Try [this site](http://www.text2speech.org/).
 - [ ] Add audio button to stop/repeat audio.
+- [ ] Add each interactive element, with audio
 - [ ] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
+- [ ] Add interactive elements (not mini game)
 - [ ] Release as v0.1
-- [ ] Machine-generate speech for each scene; add it in.
+- [ ] Vector/scene art for each scene? (epic)
 - [ ] Find and integrate audio for the final page du'a
-- [ ] Add mini game (break this into stories)
+- [ ] Add mini game (epic)
 - [ ] Write draft of educator's guide (content only, no presentation!)
   - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
 - [ ] Finish and publish v0.1.0
