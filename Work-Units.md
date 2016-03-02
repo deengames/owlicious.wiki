@@ -11,6 +11,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Create images for all text; add it to each scene.
 - [ ] Add interactive elements (not mini game)
 - [ ] Add audio for each interactive element. Try [this site](http://www.text2speech.org/)
+- [ ] Add audio button to stop/repeat audio.
 - [ ] Release as v0.1
 - [ ] Machine-generate speech for each scene; add it in.
 - [ ] Find and integrate audio for the final page du'a
