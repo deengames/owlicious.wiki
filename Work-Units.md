@@ -27,7 +27,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] Solicit and integrate feedback from:
   - [ ] Wife
   - [x] Imran
-  - [ ] Asad
+  - [x] Asad
   - [ ] Saif
 - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
 
