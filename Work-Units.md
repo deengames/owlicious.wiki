@@ -28,10 +28,13 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Saif
 - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
 
-
-# Uncommited: Revise
+# Beyond v0.1
+- [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
 - Get the art done properly, ask @silatsaif
 - Finish and polish educator's guide
-- Release it on the Android store, and on Deen Games (all platforms)
-- ~~Work with Tabish to get iOS versions released and on the app store~~
-- Read Shaun Tan's "Rules of Summer," and start the next book: Rabia's Robots
+
+
+# It's done. Now what?
+- [x] ~~Work with Tabish to get iOS versions released and on the app store~~
+- [ ] See if there's a way to get this done. Can someone else help?
+- [ ] Read Shaun Tan's "Rules of Summer," and start the next book: Rabia's Robots
