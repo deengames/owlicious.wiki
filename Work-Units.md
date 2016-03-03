@@ -14,10 +14,10 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] Add each interactive element, with audio
 - [ ] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
 - [ ] Add interactive elements (not mini game)
-  - [ ] Make images for each interactive element
-  - [ ] Place images in scenes
-  - [ ] Generate and add audio for each element
-- [ ] Release as v0.1
+  - [x] Make images for each interactive element
+  - [x] Generate audio for each element
+  - [ ] Place images in scenes, with audio
+- [ ] Release as v0.1 on `gh-pages`
 - [ ] Vector/scene art for each scene? (epic)
 - [ ] Find and integrate audio for the final page du'a
 - [ ] Add mini game (epic)
