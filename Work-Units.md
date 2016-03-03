@@ -11,7 +11,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Create images for all text; add it to each scene.
 - [x] Add audio for each slide. Try [this site](http://www.text2speech.org/).
 - [x] Add audio button to stop/repeat audio.
-- [ ] Add each interactive element, with audio
 - [ ] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
 - [ ] Add interactive elements (not mini game)
   - [x] Make images for each interactive element
