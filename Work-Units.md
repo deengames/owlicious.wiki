@@ -17,6 +17,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Make images for each interactive element
   - [x] Generate audio for each element
   - [ ] Place images in scenes, with audio
+  - [ ] Batch convert mp3 to ogg (ask Asad)
 - [ ] Release as v0.1 on `gh-pages`
 - [ ] Vector/scene art for each scene? (epic)
 - [ ] Find and integrate audio for the final page du'a
