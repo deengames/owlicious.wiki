@@ -12,15 +12,17 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Add audio for each slide. Try [this site](http://www.text2speech.org/).
 - [x] Add audio button to stop/repeat audio.
 - [ ] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
-- [ ] Add interactive elements (not mini game)
+- [x] Add interactive elements (not mini game)
   - [x] Make images for each interactive element
   - [x] Generate audio for each element
-  - [ ] Place images in scenes, with audio
-  - [ ] Batch convert mp3 to ogg (ask Asad)
-- [ ] Release as v0.1 on `gh-pages`
+  - [x] Place images in scenes, with audio
+- [x] Batch convert mp3 to ogg (ask Asad)
+- [x] Release as v0.1 on `gh-pages`
 - [ ] Vector/scene art for each scene? (epic)
 - [ ] Find and integrate audio for the final page du'a
 - [ ] Add mini game (epic)
+- [ ] Code the scene where the owl turns his head
+- [ ] Add random clouds to the second scene
 - [ ] Write draft of educator's guide (content only, no presentation!)
   - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
 - [ ] Finish and publish v0.1.0
