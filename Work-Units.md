@@ -42,6 +42,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Asad
   - [ ] Saif
 - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
+- [ ] Final pass for v1.0.0
+  - [ ] Text padding and font size is all the same?
+  - [ ] Re-record with kids voices for audio
 
 # Beyond v1.0
 - Get the art done properly, ask @silatsaif
