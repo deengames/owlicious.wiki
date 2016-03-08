@@ -24,7 +24,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
   - [x] Slide 7, at "burp" sound to end of speech
   - [x] Fix audio on Flash
-  - [ ] Release as v0.2 on `gh-pages`
+  - [x] Release as v0.2 on `gh-pages`
 - [ ] Code Work Units
   - [ ] Add mini game (epic) and release as v0.3
   - [ ] Code the scene where the owl turns his head
