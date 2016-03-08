@@ -22,7 +22,8 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Re-integrate science learning goals into content (update slides)
   - [x] Update game to match learning goals
   - [x] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
-  - [ ] Slide 7, at "burp" sound to end of speech
+  - [x] Slide 7, at "burp" sound to end of speech
+  - [ ] Fix audio on Flash
   - [ ] Release as v0.2 on `gh-pages`
 - [ ] Code Work Units
   - [ ] Add mini game (epic) and release as v0.3
