@@ -18,7 +18,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Batch convert mp3 to ogg (ask Asad)
 - [x] Release as v0.1 on `gh-pages`
 - [x] Find and integrate audio for the final page du'a
-- [ ] Second draft
+- [x] Second draft
   - [x] Re-integrate science learning goals into content (update slides)
   - [x] Update game to match learning goals
   - [x] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
