@@ -18,6 +18,8 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Batch convert mp3 to ogg (ask Asad)
 - [x] Release as v0.1 on `gh-pages`
 - [x] Find and integrate audio for the final page du'a
+- [x] Finish and publish v0.1.0
+  - [x] Email shura and ask for feedback
 - [x] Second draft
   - [x] Re-integrate science learning goals into content (update slides)
   - [x] Update game to match learning goals
@@ -35,8 +37,10 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Release as v0.5
 - [ ] Write draft of educator's guide (content only, no presentation!)
   - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
-- [x] Finish and publish v0.1.0
-  - [x] Email shura and ask for feedback
+- [ ] Re-record with kids voices for audio
+  - [ ] Raw recordings
+  - [ ] Crop and convert to ogg
+  - [ ] Re-convert to MP3 (re-test as Flash)
 - [ ] Solicit and integrate feedback from:
   - [ ] Wife
   - [x] Imran
@@ -45,8 +49,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
 - [ ] Final pass for v1.0.0
   - [ ] Text padding and font size is all the same?
-  - [ ] Re-record with kids voices for audio
-
 # Beyond v1.0
 - Get the art done properly, ask @silatsaif
 - Finish and polish educator's guide
