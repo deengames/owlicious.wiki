@@ -19,7 +19,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Release as v0.1 on `gh-pages`
 - [x] Find and integrate audio for the final page du'a
 - [ ] Second draft
-  - [ ] Re-integrate science learning goals into content (update slides)
+  - [x] Re-integrate science learning goals into content (update slides)
   - [ ] Update game to match learning goals
   - [ ] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
   - [ ] Release as v0.2 on `gh-pages`
