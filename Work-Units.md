@@ -20,7 +20,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [x] Find and integrate audio for the final page du'a
 - [ ] Second draft
   - [x] Re-integrate science learning goals into content (update slides)
-  - [ ] Update game to match learning goals
+  - [x] Update game to match learning goals
   - [x] Redo text image for `Flying Out` -- Y is cut short and "come" => "comes"
   - [ ] Slide 7, at "burp" sound to end of speech
   - [ ] Release as v0.2 on `gh-pages`
