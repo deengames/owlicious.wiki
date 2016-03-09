@@ -54,7 +54,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 # Beyond v1.0
 - Get the art done properly, ask @silatsaif
 - Finish and polish educator's guide
-
+- Figure out how to write test automation (`Screen` and `Element` classes specifically) -- maybe rip out hooks to Flixel code. `mockatoo` helps.
 
 # It's done. Now what?
 - [x] ~~Work with Tabish to get iOS versions released and on the app store~~
