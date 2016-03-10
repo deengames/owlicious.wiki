@@ -28,6 +28,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Fix audio on Flash
   - [x] Release as v0.2 on `gh-pages`
 - [ ] Add "swipe" image on title screen
+- [ ] Rock/bush has to move to find the mouse
+  - [ ] Actual, movable element
+  - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
 - [ ] Code Work Units
   - [ ] Add mini game (epic) and release as v0.3
   - [ ] Code the scene where the owl turns his head
