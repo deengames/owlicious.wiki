@@ -32,8 +32,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Add random clouds to the second scene
     - [x] Prove you can have a custom screen class, while still loading content
     - [x] Add clouds (illusion of speed)
-    - [ ] Fix Z-ordering (BG Z is -1000, can specify Z in json)
-  - [ ] Add mini game (epic) and release as v0.3
+    - [x] Fix Z-ordering (BG Z is -1000, can specify Z in json)
+    - [ ] Can't swipe through the cloudy slide :(
+  - [ ] Add mini game (epic) and release (Asad is prototyping)
   - [ ] Code the scene where the owl turns his head
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Rock/bush has to move to find the mouse
