@@ -60,6 +60,11 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] Final v1.0.0 release
   - [ ] Text padding and font size is all the same?
 - v1.1 release
+  - [ ] Pick and use a logo
+    - [ ] Find an SVG logo of an owl
+    - [ ] Submit the `svg` test/build automation (one successful test)
+    - [ ] Make sure your icon generates correctly on Android
+  - [ ] Sanity test on Android
   - Get the art done properly, ask @silatsaif
   - Figure out how to write test automation (`Screen` and `Element` classes specifically) -- maybe rip out hooks to Flixel code. `mockatoo` helps.
   - Ask TMH dads for feedback
