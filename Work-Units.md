@@ -63,8 +63,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - Get the art done properly, ask @silatsaif
   - Figure out how to write test automation (`Screen` and `Element` classes specifically) -- maybe rip out hooks to Flixel code. `mockatoo` helps.
   - Ask TMH dads for feedback
-  
-# It's done. Now what?
-- [x] ~~Work with Tabish to get iOS versions released and on the app store~~
-- [ ] See if there's a way to get iOS done. Can someone else help?
+  - See if there's a way to get iOS done. Can someone else help?
+
+# Next abook
 - [ ] Read Shaun Tan's "Rules of Summer," and start the next book: Rabia's Robots
