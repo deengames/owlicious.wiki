@@ -28,12 +28,12 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Fix audio on Flash
   - [x] Add "swipe" image on title screen
 - [ ] v0.3 release
-  - [ ] Add random clouds to the second scene
+  - [x] Add random clouds to the second scene
     - [x] Prove you can have a custom screen class, while still loading content
     - [x] Add clouds (illusion of speed)
     - [x] Fix Z-ordering (BG Z is -1000, can specify Z in json)
-    - [ ] Can't swipe through the cloudy slide :(
-    - [ ] Code the scene where the owl turns his head
+    - [x] Can't swipe through the cloudy slide :(
+  - [ ] Code the scene where the owl turns his head
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Rock/bush has to move to find the mouse
     - [ ] Actual, movable element
