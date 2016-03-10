@@ -33,12 +33,12 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Add clouds (illusion of speed)
     - [x] Fix Z-ordering (BG Z is -1000, can specify Z in json)
     - [x] Can't swipe through the cloudy slide :(
-  - [ ] Code the scene where the owl turns his head
-  - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Rock/bush has to move to find the mouse
-    - [ ] Actual, movable element
+    - [x] Actual, movable element
+    - [ ] Swiping doesn't happen if you click/release anything
     - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
-  - [ ] Clouds can be popped
+  - [ ] Clouds can be popped (bubble noise, they respawn)
+  - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
 - [ ] v0.4 release
   - [ ] Add mini game (epic) and release (Asad is prototyping)
   - [ ] Art for each scene? (epic)
