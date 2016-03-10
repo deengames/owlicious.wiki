@@ -40,10 +40,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Rock/bush has to move to find the mouse
     - [ ] Actual, movable element
     - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
-  - [ ] Release as v0.4
+  - [ ] Clouds can be popped
 - [ ] Art for each scene? (epic)
   - [ ] Either vector art or photographic collage compositions
-  - [ ] Release as v0.5
 - [ ] Write draft of educator's guide (content only, no presentation!)
   - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
 - [ ] Re-record with kids voices for audio
