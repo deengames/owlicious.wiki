@@ -29,9 +29,11 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Release as v0.2 on `gh-pages`
 - [x] Add "swipe" image on title screen
 - [ ] Code Work Units
+  - [ ] Add random clouds to the second scene
+    - [ ] Prove you can have a custom screen class, while still loading content
+    - [ ] Add clouds (illusion of speed)
   - [ ] Add mini game (epic) and release as v0.3
   - [ ] Code the scene where the owl turns his head
-  - [ ] Add random clouds to the second scene
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Rock/bush has to move to find the mouse
     - [ ] Actual, movable element
