@@ -27,15 +27,15 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Slide 7, at "burp" sound to end of speech
   - [x] Fix audio on Flash
   - [x] Release as v0.2 on `gh-pages`
-- [ ] Add "swipe" image on title screen
-- [ ] Rock/bush has to move to find the mouse
-  - [ ] Actual, movable element
-  - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
+- [x] Add "swipe" image on title screen
 - [ ] Code Work Units
   - [ ] Add mini game (epic) and release as v0.3
   - [ ] Code the scene where the owl turns his head
   - [ ] Add random clouds to the second scene
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
+  - [ ] Rock/bush has to move to find the mouse
+    - [ ] Actual, movable element
+    - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
   - [ ] Release as v0.4
 - [ ] Vector/scene art for each scene? (epic)
   - [ ] Release as v0.5
