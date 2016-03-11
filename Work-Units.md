@@ -37,6 +37,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Actual, movable element
     - [ ] Swiping doesn't happen if you click/release anything
     - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
+  - [ ] Flying/clouds: "ya razzaq" audio doesn't play on mouse click
   - [ ] Clouds can be popped
     - [ ] When clicked, they pop, and respawn
     - [ ] When popped, they play a bubble noise, and "popping" animation
