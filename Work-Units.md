@@ -41,6 +41,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] When clicked, they pop, and respawn
     - [ ] When popped, they play a bubble noise, and "popping" animation
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
+  - [ ] What to do with the scene about the owl turning its head?
 - [ ] v0.4 release
   - [ ] Add mini game (epic) and release (Asad is prototyping)
   - [ ] Art for each scene? (epic)
