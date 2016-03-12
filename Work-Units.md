@@ -33,10 +33,10 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Add clouds (illusion of speed)
     - [x] Fix Z-ordering (BG Z is -1000, can specify Z in json)
     - [x] Can't swipe through the cloudy slide :(
-  - [ ] Rock/bush has to move to find the mouse
+  - [x] Rock/bush has to move to find the mouse
     - [x] Actual, movable element
     - [x] Swiping doesn't happen if you click/release anything
-    - [ ] Update ppt/text/audio to tell you to search, or rustling noise in bush
+    - [x] Update ppt/text/audio to tell you to search, or rustling noise in bush
   - [ ] Flying/clouds: "ya razzaq" audio doesn't play on mouse click (current audio stops though)
   - [ ] Clouds can be popped
     - [ ] When clicked, they pop, and respawn
