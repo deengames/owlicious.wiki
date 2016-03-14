@@ -48,7 +48,13 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Implement it
   - [ ] Anything fun in the first slide, like the tree shaking on click? Leaves fall? Box falls?!
 - [ ] v0.4 release
-  - [ ] Add mini game (epic) and release (Asad is prototyping)
+  - [ ] Add mini game (epic) and release
+    - [ ] Asad's prototype
+    - [ ] Trees, mice randomly run between them, and/or off-screen, and/or on-screen
+    - [ ] Click mouse to have owl seek
+    - [ ] Catch mouse if fast enough (didn't reach tree/off-screen), eating noise
+    - [ ] Pause if mouse escaped, say something (insert dhikr)
+    - [ ] Click to move owl anywhere?
   - [ ] Art for each scene? (epic)
     - [ ] Either vector art or photographic collage compositions
   - [ ] Write draft of educator's guide (content only, no presentation!)
