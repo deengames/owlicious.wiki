@@ -38,9 +38,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Swiping doesn't happen if you click/release anything
     - [x] Update ppt/text/audio to tell you to search, or rustling noise in bush
   - [x] Flying/clouds: "ya razzaq" audio doesn't play on mouse click (current audio stops though)
-  - [ ] Clouds can be popped
-    - [ ] When clicked, they pop, and respawn
-    - [ ] When popped, they play a bubble noise, and "popping" animation
+  - [x] Clouds can be popped
+    - [x] When clicked, they pop, and respawn
+    - [x] When popped, they play a bubble noise, and "popping" animation
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] What to do with the scene about the owl turning its head?
   - [ ] Anything fun in the first slide, like the tree shaking on click? Leaves fall? Box falls?!
