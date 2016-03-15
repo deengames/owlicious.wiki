@@ -43,10 +43,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] When popped, they play a bubble noise, and "popping" animation
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Owl turns his head 270 degrees
-    - [ ] Figure out which scene makes sense to have him corkscrewing his head around
     - [ ] Fake out the art for it
-    - [ ] Implement it
-  - [ ] Anything fun in the first slide, like the tree shaking on click? Leaves fall? Box falls?!
+    - [ ] Implement it (first scene)
+    - [ ] Update text/audio to indicate he's looking for food (maybe when you click on him)
 - [ ] v0.4 release
   - [ ] Add mini game (epic) and release
     - [ ] Asad's prototype
@@ -54,7 +53,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Click mouse to have owl seek
     - [ ] Catch mouse if fast enough (didn't reach tree/off-screen), eating noise
     - [ ] Pause if mouse escaped, say something (insert dhikr)
-    - [ ] Click to move owl anywhere?
   - [ ] Art for each scene? (epic)
     - [ ] Either vector art or photographic collage compositions
   - [ ] Write draft of educator's guide (content only, no presentation!)
