@@ -28,7 +28,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Fix audio on Flash
   - [x] Add "swipe" image on title screen
 - [ ] v0.3 release
-  - [ ] Next/previous buttons (bind to next/previous screen variables being non-null)
+  - [ ] Next/previous buttons
+    - [ ] Images (including restart button redux)
+    - [ ] Contextural: only appear when next/previous screen variables are non-null
   - [x] Add random clouds to the second scene
     - [x] Prove you can have a custom screen class, while still loading content
     - [x] Add clouds (illusion of speed)
