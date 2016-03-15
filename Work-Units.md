@@ -28,9 +28,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Fix audio on Flash
   - [x] Add "swipe" image on title screen
 - [ ] v0.3 release
-  - [ ] Next/previous buttons
-    - [ ] Images (including restart button redux)
-    - [ ] Contextural: only appear when next/previous screen variables are non-null
+  - [x] Next/previous buttons
+    - [x] Images (including restart button redux)
+    - [x] Contextural: only appear when next/previous screen variables are non-null
   - [x] Add random clouds to the second scene
     - [x] Prove you can have a custom screen class, while still loading content
     - [x] Add clouds (illusion of speed)
@@ -44,12 +44,13 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Clouds can be popped
     - [x] When clicked, they pop, and respawn
     - [x] When popped, they play a bubble noise, and "popping" animation
+- [ ] v0.4 release
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Owl turns his head 270 degrees
     - [ ] Fake out the art for it
     - [ ] Implement it (first scene)
     - [ ] Update text/audio to indicate he's looking for food (maybe when you click on him)
-- [ ] v0.4 release
+- [ ] v0.5 release
   - [ ] Add mini game (epic) and release
     - [ ] Asad's prototype
     - [ ] Trees, mice randomly run between them, and/or off-screen, and/or on-screen
@@ -65,7 +66,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Raw recordings
     - [ ] Crop and convert to ogg
     - [ ] Re-convert to MP3 (re-test as Flash)
-- [ ] v0.5 release
+- [ ] v0.6 release
   - [ ] Solicit and integrate feedback from:
     - [ ] Wife
     - [ ] Imran
