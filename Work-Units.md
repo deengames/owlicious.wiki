@@ -47,7 +47,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] v0.4 release
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Owl turns his head 270 degrees
-    - [ ] Fake out the art for it
+    - [ ] Fake out the art for it (just a body placeholder, we're using a top-down view of the head)
     - [ ] Implement it (first scene)
     - [ ] Update text/audio to indicate he's looking for food (maybe when you click on him)
 - [ ] v0.5 release
