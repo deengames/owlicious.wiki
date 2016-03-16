@@ -27,7 +27,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Slide 7, at "burp" sound to end of speech
   - [x] Fix audio on Flash
   - [x] Add "swipe" image on title screen
-- [ ] v0.3 release
+- [x] v0.3 draft
   - [x] Next/previous buttons
     - [x] Images (including restart button redux)
     - [x] Contextural: only appear when next/previous screen variables are non-null
@@ -44,13 +44,13 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Clouds can be popped
     - [x] When clicked, they pop, and respawn
     - [x] When popped, they play a bubble noise, and "popping" animation
-- [ ] v0.4 release
+- [ ] v0.4 draft
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Owl turns his head 270 degrees
     - [ ] Fake out the art for it (just a body placeholder, we're using a top-down view of the head)
     - [ ] Implement it (first scene)
     - [ ] Update text/audio to indicate he's looking for food (maybe when you click on him)
-- [ ] v0.5 release
+- [ ] v0.5 draft
   - [ ] Add mini game (epic) and release
     - [ ] Asad's prototype
     - [ ] Trees, mice randomly run between them, and/or off-screen, and/or on-screen
@@ -66,16 +66,16 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Raw recordings
     - [ ] Crop and convert to ogg
     - [ ] Re-convert to MP3 (re-test as Flash)
-- [ ] v0.6 release
+- [ ] v0.6 draft
   - [ ] Solicit and integrate feedback from:
     - [ ] Wife
     - [ ] Imran
     - [ ] Asad
     - [ ] Saif
   - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
-- [ ] Final v1.0.0 release
+- [ ] Final v1.0.0 draft
   - [ ] Text padding and font size is all the same?
-- v1.1 release
+- v1.1 draft
   - [ ] Pick and use a logo
     - [ ] Find an SVG logo of an owl
     - [ ] Submit the `svg` test/build automation (one successful test)
