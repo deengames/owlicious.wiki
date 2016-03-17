@@ -52,9 +52,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Mice run away on the third scene when clicked
   - [ ] Mini-game
     - [x] Setup some trees and the owl in the middle
-    - [ ] Click a bush. It rustles (noise/moves)
-    - [ ] A mouse runs out. He grabs it, *chomp* noise, returns to rest position
-    - [ ] Multiple simultaneous mice? No problem, first come first serve
+    - [x] Basic mouse tracking and roosting behaviour
+    - [x] Multiple simultaneous mice? No problem, first come first serve
+    - [ ] Click a bush. It rustles (noise/moves) and spawns a mouse. Squeak/chomp when he grabs it.
     - [ ] Add a star at the bottom as score. Maybe combine 5/10 into a different colour.
 - [ ] v0.5 draft
   - [ ] Art for each scene? (epic)
