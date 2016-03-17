@@ -50,14 +50,13 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [x] Mice run away on the third scene when clicked
-  - [ ] Mini-game
+  - [x] Mini-game
     - [x] Setup some trees and the owl in the middle
     - [x] Basic mouse tracking and roosting behaviour
     - [x] Multiple simultaneous mice? No problem, first come first serve
     - [x] Sideways mouse art
     - [x] Click a bush. It rustles (noise/moves) and spawns a mouse.
     - [x] Squeak/chomp when Owlicious grabs the mouse.
-    - [ ] Add a star at the bottom as score. Maybe combine 5/10 into a different colour.
   - [ ] Entice people to click on stuff. Animation/sparkly.
     - [ ] Clouds
     - [ ] Owl?
