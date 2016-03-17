@@ -51,7 +51,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [x] Mice run away on the third scene when clicked
   - [ ] Mini-game
-    - [ ] Setup some trees and the owl in the middle
+    - [x] Setup some trees and the owl in the middle
     - [ ] Click a bush. It rustles (noise/moves)
     - [ ] A mouse runs out. He grabs it, *chomp* noise, returns to rest position
     - [ ] Multiple simultaneous mice? No problem, first come first serve
