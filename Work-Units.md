@@ -55,8 +55,8 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Basic mouse tracking and roosting behaviour
     - [x] Multiple simultaneous mice? No problem, first come first serve
     - [x] Sideways mouse art
-    - [ ] Click a bush. It rustles (noise/moves) and spawns a mouse.
-    - [ ] Squeak/chomp when Owlicious grabs the mouse.
+    - [x] Click a bush. It rustles (noise/moves) and spawns a mouse.
+    - [x] Squeak/chomp when Owlicious grabs the mouse.
     - [ ] Add a star at the bottom as score. Maybe combine 5/10 into a different colour.
   - [ ] Entice people to click on stuff. Animation/sparkly.
     - [ ] Clouds
@@ -66,7 +66,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Vector art and polish for each scene
     - [ ] Redo owl as vector
     - [ ] Mice need to lose weight. Srsly.
-    - [ ] Variation. Two or more mouse squeaks, mice colours, trees/bushes, etc.
+    - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
     - [ ] Try animation. Pls. You.
     - [ ] Proper backgrounds.
     - [ ] Can I make the text look better somehow?
