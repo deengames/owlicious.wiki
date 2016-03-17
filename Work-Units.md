@@ -46,17 +46,15 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] When popped, they play a bubble noise, and "popping" animation
 - [ ] v0.4 draft
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
-  - [ ] Owl turns his head 270 degrees
-    - [ ] Fake out the art for it (just a body placeholder, we're using a top-down view of the head)
-    - [ ] Implement it (first scene)
-    - [ ] Update text/audio to indicate he's looking for food (maybe when you click on him)
+  - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
+  - [ ] Mice run away on the third scene when clicked
+  - [ ] Mini-game
+    - [ ] Setup some trees and the owl in the middle
+    - [ ] Click a bush. It rustles (noise/moves)
+    - [ ] A mouse runs out. He grabs it, *chomp* noise, returns to rest position
+    - [ ] Multiple simultaneous mice? No problem, first come first serve
+    - [ ] Add a star at the bottom as score. Maybe combine 5/10 into a different colour.
 - [ ] v0.5 draft
-  - [ ] Add mini game (epic) and release
-    - [ ] Asad's prototype
-    - [ ] Trees, mice randomly run between them, and/or off-screen, and/or on-screen
-    - [ ] Click mouse to have owl seek
-    - [ ] Catch mouse if fast enough (didn't reach tree/off-screen), eating noise
-    - [ ] Pause if mouse escaped, say something (insert dhikr)
   - [ ] Art for each scene? (epic)
     - [ ] Either vector art or photographic collage compositions
   - [ ] Write draft of educator's guide (content only, no presentation!)
