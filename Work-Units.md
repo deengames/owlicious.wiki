@@ -54,11 +54,16 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Setup some trees and the owl in the middle
     - [x] Basic mouse tracking and roosting behaviour
     - [x] Multiple simultaneous mice? No problem, first come first serve
-    - [ ] Click a bush. It rustles (noise/moves) and spawns a mouse. Squeak/chomp when he grabs it.
+    - [ ] Sideways mouse art
+    - [ ] Click a bush. It rustles (noise/moves) and spawns a mouse.
+    - [ ] Squeak/chomp when Owlicious grabs the mouse.
     - [ ] Add a star at the bottom as score. Maybe combine 5/10 into a different colour.
 - [ ] v0.5 draft
-  - [ ] Art for each scene? (epic)
-    - [ ] Either vector art or photographic collage compositions
+  - [ ] Vector art and polish for each scene
+    - [ ] Redo owl as vector
+    - [ ] Try animation. Pls. You.
+    - [ ] Proper backgrounds.
+    - [ ] Can I make the text look better somehow?
   - [ ] Write draft of educator's guide (content only, no presentation!)
     - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
     - [ ] Finish and polish educator's guide
