@@ -49,7 +49,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Refactor `Obstacle` out
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
-  - [ ] Mice run away on the third scene when clicked
+  - [x] Mice run away on the third scene when clicked
   - [ ] Mini-game
     - [ ] Setup some trees and the owl in the middle
     - [ ] Click a bush. It rustles (noise/moves)
