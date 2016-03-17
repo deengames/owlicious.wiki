@@ -45,7 +45,8 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] When clicked, they pop, and respawn
     - [x] When popped, they play a bubble noise, and "popping" animation
 - [ ] v0.4 draft
-  - [ ] Refactor cloud into `game.json` as a custom class
+  - [x] Refactor cloud into `game.json` as a custom class
+  - [x] Refactor `Obstacle` out
   - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [ ] Mice run away on the third scene when clicked
