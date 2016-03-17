@@ -65,6 +65,8 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Redo owl as vector
+    - [ ] Mice need to lose weight. Srsly.
+    - [ ] Variation. Two or more mouse squeaks, mice colours, trees/bushes, etc.
     - [ ] Try animation. Pls. You.
     - [ ] Proper backgrounds.
     - [ ] Can I make the text look better somehow?
