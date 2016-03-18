@@ -47,8 +47,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] v0.4 draft
   - [x] Refactor cloud into `game.json` as a custom class
   - [x] Refactor `Obstacle` out
-  - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
-  - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [x] Mice run away on the third scene when clicked
   - [x] Mini-game
     - [x] Setup some trees and the owl in the middle
@@ -57,18 +55,18 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Sideways mouse art
     - [x] Click a bush. It rustles (noise/moves) and spawns a mouse.
     - [x] Squeak/chomp when Owlicious grabs the mouse.
-  - [ ] Entice people to click on stuff. Animation/sparkly.
-    - [ ] Clouds
-    - [ ] Owl?
-    - [ ] Bushes/rocks.
+  - [ ] Intro animation that shows you can click on stuff (show speech bubble, ". . ." animate) -- angry birds style
+  - [ ] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Redo owl as vector
+    - [ ] Recheck all scenes for missing art. Note work units appropriately.
     - [ ] Mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
     - [ ] Try animation. Pls. You.
     - [ ] Proper backgrounds.
     - [ ] Can I make the text look better somehow?
+  - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [ ] Write draft of educator's guide (content only, no presentation!)
     - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
     - [ ] Finish and polish educator's guide
