@@ -60,21 +60,22 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Redo owl as vector
-    - [ ] Recheck all scenes for missing art. Note work units appropriately.
-    - [ ] Mice need to lose weight. Srsly.
+    - [ ] Some scenes are bare. Add content. (Break out into WUs)
+    - [ ] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
     - [ ] Try animation. Pls. You.
     - [ ] Proper backgrounds.
     - [ ] Can I make the text look better somehow?
-  - [ ] Day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [ ] Write draft of educator's guide (content only, no presentation!)
     - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
     - [ ] Finish and polish educator's guide
+- [ ] v0.6 draft
+  - [ ] Ask yourself/shura: day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [ ] Re-record with kids voices for audio
     - [ ] Raw recordings
     - [ ] Crop and convert to ogg
     - [ ] Re-convert to MP3 (re-test as Flash)
-- [ ] v0.6 draft
+- [ ] v0.7 draft
   - [ ] Solicit and integrate feedback from:
     - [ ] Wife
     - [ ] Imran
