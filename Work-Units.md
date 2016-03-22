@@ -44,7 +44,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Clouds can be popped
     - [x] When clicked, they pop, and respawn
     - [x] When popped, they play a bubble noise, and "popping" animation
-- [ ] v0.4 draft
+- [x] v0.4 draft
   - [x] Refactor cloud into `game.json` as a custom class
   - [x] Refactor `Obstacle` out
   - [x] Mice run away on the third scene when clicked
