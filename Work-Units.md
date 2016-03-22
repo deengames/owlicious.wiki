@@ -57,13 +57,14 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Squeak/chomp when Owlicious grabs the mouse.
   - [x] Introduction instructions
   - [x] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
-  - [ ] Bug-fixes on Flash
+  - [x] Bug-fixes on Flash
     - [x] An audio file is 16KHz
     - [x] "Lands on a tree" scene audio doesn't match text
     - [x] "Lands on a tree" scene crashes in Flash
     - [x] Rustling noise not there on Flash
-  - [ ] Bug-fixes
+  - [x] Bug-fixes
     - [x] Clouds are always under Owlicious
+  - [ ] Re-add pellet to cough scene
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Some scenes are bare. Add content. (Break out into WUs)
