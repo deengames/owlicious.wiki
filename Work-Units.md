@@ -58,9 +58,10 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Introduction instructions
   - [x] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
   - [ ] Bug-fixes on Flash
-    - [ ] Audio file is 16KHz
-    - [ ] "Lands on a tree" scene audio doesn't match text
-    - [ ] "Lands on a tree" scene crashes in Flash
+    - [x] An audio file is 16KHz
+    - [x] "Lands on a tree" scene audio doesn't match text
+    - [x] "Lands on a tree" scene crashes in Flash
+    - [ ] Rustling noise not there on Flash
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Some scenes are bare. Add content. (Break out into WUs)
