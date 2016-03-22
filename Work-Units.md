@@ -60,6 +60,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Some scenes are bare. Add content. (Break out into WUs)
+    - [ ] Ask yourself/shura: day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
     - [ ] Redo owl as vector
     - [ ] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
@@ -70,7 +71,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
     - [ ] Finish and polish educator's guide
 - [ ] v0.6 draft
-  - [ ] Ask yourself/shura: day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
   - [ ] Re-record with kids voices for audio
     - [ ] Raw recordings
     - [ ] Crop and convert to ogg
