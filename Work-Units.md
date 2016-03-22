@@ -64,7 +64,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Rustling noise not there on Flash
   - [x] Bug-fixes
     - [x] Clouds are always under Owlicious
-  - [ ] Re-add pellet to cough scene
+  - [x] Re-add pellet to cough scene
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Some scenes are bare. Add content. (Break out into WUs)
