@@ -55,7 +55,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Sideways mouse art
     - [x] Click a bush. It rustles (noise/moves) and spawns a mouse.
     - [x] Squeak/chomp when Owlicious grabs the mouse.
-  - [ ] Intro animation that shows you can click on stuff (show speech bubble, ". . ." animate) -- angry birds style
+  - [x] Intro
   - [x] Tap the owl's head (pellet slide) to have him cough up a fresh pellet for you.
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
