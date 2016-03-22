@@ -61,7 +61,9 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] An audio file is 16KHz
     - [x] "Lands on a tree" scene audio doesn't match text
     - [x] "Lands on a tree" scene crashes in Flash
-    - [ ] Rustling noise not there on Flash
+    - [x] Rustling noise not there on Flash
+  - [ ] Bug-fixes
+    - [x] Clouds are always under Owlicious
 - [ ] v0.5 draft
   - [ ] Vector art and polish for each scene
     - [ ] Some scenes are bare. Add content. (Break out into WUs)
