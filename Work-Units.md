@@ -66,8 +66,10 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Clouds are always under Owlicious
   - [x] Re-add pellet to cough scene
 - [ ] v0.5 draft
-  - [ ] Some scenes are bare. Add content. (Break out into WUs)
-  - [ ] Day/night toggle on the first scene
+  - [ ] First scene: summon clouds for rain, owl goes into box. Comes out when it stops raining.
+  - [ ] Call it parts, not pages (tutorial text/audio)
+  - [ ] Mini-game mice run a bit vertically too. Owl terminates if x is out of bounds, or y.
+  - [ ] Day/night toggle on the final scene
     - [ ] Sun/moon drops and then the other one rises
     - [ ] Cross-fade background. (Put the night time one under and change alpha of the daytime one)
     - [ ] "Black out" all images (use a color transform?) at night, except owl
