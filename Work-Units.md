@@ -66,9 +66,11 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Clouds are always under Owlicious
   - [x] Re-add pellet to cough scene
 - [ ] v0.5 draft
-  - [ ] First scene: summon clouds for rain, owl goes into box. Comes out when it stops raining.
+  - [ ] Rain toggle on the first scene. 
+    - [ ] Owl blinks its eyes when clicked on and when it goes in
   - [ ] Call it parts, not pages (tutorial text/audio)
   - [ ] Mini-game mice run a bit vertically too. Owl terminates if x is out of bounds, or y.
+  - [ ] Combine squirrel-home and final scene. Use learning objectives to determine text; leave du'a.
   - [ ] Day/night toggle on the final scene
     - [ ] Sun/moon drops and then the other one rises
     - [ ] Cross-fade background. (Put the night time one under and change alpha of the daytime one)
