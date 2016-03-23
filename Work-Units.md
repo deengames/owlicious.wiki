@@ -66,18 +66,24 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Clouds are always under Owlicious
   - [x] Re-add pellet to cough scene
 - [ ] v0.5 draft
+  - [ ] Some scenes are bare. Add content. (Break out into WUs)
+  - [ ] Day/night toggle on the first scene
+    - [ ] Sun/moon drops and then the other one rises
+    - [ ] Cross-fade background. (Put the night time one under and change alpha of the daytime one)
+    - [ ] "Black out" all images (use a color transform?) at night, except owl
+    - [ ] He says something like "alhamdulillah, it's night time!"
   - [ ] Vector art and polish for each scene
-    - [ ] Some scenes are bare. Add content. (Break out into WUs)
-    - [ ] Ask yourself/shura: day/night toggle on the first scene (click the sun/moon to toggle, how do we transition art?)
     - [ ] Redo owl as vector
     - [ ] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
-    - [ ] Try animation. Pls. You.
     - [ ] Proper backgrounds.
-    - [ ] Can I make the text look better somehow?
-  - [ ] Write draft of educator's guide (content only, no presentation!)
+    - [ ] Proper text. Can I make the text look better somehow?
+  - [ ] Write draft of educator's guide
     - [ ] Read existing ones to figure out what goes inside. We aim at homeschoolers, not just teachers.
-    - [ ] Finish and polish educator's guide
+    - [ ] Write out content only (no presentation).
+    - [ ] Show game+guide to some homeschoolers and get their feedback. Integrate it. And changes to the game.
+    - [ ] Get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
+    - [ ] Finish and polish educator's guide, including screenshots
 - [ ] v0.6 draft
   - [ ] Re-record with kids voices for audio
     - [ ] Raw recordings
@@ -89,19 +95,17 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Imran
     - [ ] Asad
     - [ ] Saif
-  - [ ] Talk to wife and get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
 - [ ] Final v1.0.0 draft
   - [ ] Text padding and font size is all the same?
-- v1.1 draft
   - [ ] Pick and use a logo
     - [ ] Find an SVG logo of an owl
     - [ ] Submit the `svg` test/build automation (one successful test)
     - [ ] Make sure your icon generates correctly on Android
-  - [ ] Sanity test on Android
-  - Get the art done properly, ask @silatsaif
-  - Figure out how to write test automation (`Screen` and `Element` classes specifically) -- maybe rip out hooks to Flixel code. `mockatoo` helps.
-  - Ask TMH dads for feedback
-  - See if there's a way to get iOS done. Can someone else help?
+  - [ ] Test and fix on Android
+- [ ] v1.1 Draft
+  - [ ] Figure out how to write test automation (`Screen` and `Element` classes specifically) -- maybe rip out hooks to Flixel code. `mockatoo` helps.
+  - [ ] Ask TMH dads for feedback
+  - [ ] See if there's a way to get iOS done. Can someone else help?
 
 # Next abook
 - [ ] Read Shaun Tan's "Rules of Summer," and start the next book: Rabia's Robots
