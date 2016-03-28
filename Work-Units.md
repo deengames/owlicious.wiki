@@ -67,6 +67,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Re-add pellet to cough scene
 - [ ] v0.5 draft
   - [ ] Call it parts, not pages (tutorial text/audio)
+  - [ ] Mini-game trees rustle and owl hoots
   - [ ] Mini-game mice run a bit vertically too. Owl terminates if x is out of bounds, or y.
   - [ ] Combine squirrel-home and final scene. Use learning objectives to determine text; leave du'a.
   - [ ] Vector art and polish for each scene
