@@ -83,7 +83,11 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Get feedback on extra materials for homeschooling (add tasks for any new work). Maybe colouring sheets, Q&A, meta-games ("find the seven ... in the app"), etc.
 - [ ] v0.6 draft
   - [ ] Rain toggle on the first scene. 
-    - [ ] Owl blinks its eyes when clicked on and when it goes in
+    - [ ] Clouds appear and it starts raining
+    - [ ] Owl darts into the owl box
+    - [ ] Owl blinks its eyes when clicked on when it's inside the owl box
+    - [ ] Rain stops and clouds disappear when un-toggled
+    - [ ] Owl pops out after the rain ends
   - [ ] Day/night toggle on the final scene
     - [ ] Sun/moon drops and then the other one rises
     - [ ] Cross-fade background. (Put the night time one under and change alpha of the daytime one)
@@ -91,6 +95,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] He says something like "alhamdulillah, it's night time!"
   - [ ] Finish and polish educator's guide, including screenshots
   - [ ] Re-record with kids voices for audio
+    - [ ] Buy a microphone
     - [ ] Raw recordings
     - [ ] Crop and convert to ogg
     - [ ] Re-convert to MP3 (re-test as Flash)
