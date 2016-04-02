@@ -72,7 +72,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [x] Mini-game mice run a bit vertically too. Owl terminates if x is out of bounds, or y.
   - [ ] Vector art and polish for each scene
     - [x] Redo owl as vector
-    - [ ] Replace owl PNGs so they all look nice.
     - [ ] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
     - [ ] Proper backgrounds.
@@ -94,7 +93,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Cross-fade background. (Put the night time one under and change alpha of the daytime one)
     - [ ] "Black out" all images (use a color transform?) at night, except owl
     - [ ] He says something like "alhamdulillah, it's night time!"
-  - [ ] Finish and polish educator's guide, including screenshots
+  - [ ] Finish and polish educator's guide, including screenshots.
   - [ ] Re-record with kids voices for audio
     - [ ] Buy a microphone
     - [ ] Raw recordings
@@ -115,7 +114,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Make sure your icon generates correctly on Android
   - [ ] Test and fix on Android
 - [ ] v1.1 Draft
-  - [ ] Figure out how to write test automation (`Screen` and `Element` classes specifically) -- maybe rip out hooks to Flixel code. `mockatoo` helps.
   - [ ] Ask TMH dads for feedback
   - [ ] See if there's a way to get iOS done. Can someone else help?
 
