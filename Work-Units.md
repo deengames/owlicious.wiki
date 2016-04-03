@@ -75,7 +75,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
       - [x] Owl hoot is not 11025, 22050 and 44100kHz
   - [ ] Vector art and polish for each scene
     - [x] Redo owl as vector
-    - [ ] Bush-spawned mice need to lose weight. Srsly.
+    - [x] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
     - [ ] Proper backgrounds.
     - [ ] Proper text. Can I make the text look better somehow?
