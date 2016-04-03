@@ -77,7 +77,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Redo owl as vector
     - [x] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
-      - [ ] Image variation
+      - [x] Image variation
       - [ ] Audio variation
     - [ ] Proper backgrounds.
     - [ ] Proper text. Can I make the text look better somehow?
