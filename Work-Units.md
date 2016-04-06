@@ -75,7 +75,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
       - [x] Owl hoot is not 11025, 22050 and 44100kHz
   - [ ] Vector art and polish for each scene
     - [x] Redo owl as vector
-      - [ ] Owl box scene: head only
+      - [x] Owl box scene: head only
       - [ ] Cloud scene: face right and wings out
       - [ ] Rocks scene: top of head
       - [ ] Hunting scene: same flying pic; face direction of movement.
@@ -83,7 +83,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
       - [x] Image variation
       - [ ] Second bush looks bad. Redo it.
-      - [ ] Second cloud doesn't match. Use the same style as the first cloud.
+      - [x] Second cloud doesn't match. Use the same style as the first cloud.
       - [ ] Audio variation
     - [ ] Squirrel's nest scene: add nest and tree (large: close-up)
     - [ ] Owl pellet scene: same as above, and shrink owl slightly
