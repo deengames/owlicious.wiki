@@ -82,7 +82,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
     - [x] Bush-spawned mice need to lose weight. Srsly.
     - [ ] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
       - [x] Image variation
-      - [ ] Second bush looks bad. Redo it.
+      - [x] Second bush looks bad. Redo it.
       - [x] Second cloud doesn't match. Use the same style as the first cloud.
       - [ ] Audio variation
     - [ ] Squirrel's nest scene: add nest and tree (large: close-up)
