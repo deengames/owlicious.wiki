@@ -76,9 +76,6 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] Vector art and polish for each scene
     - [x] Redo owl as vector
       - [x] Owl box scene: head only
-      - [ ] Cloud scene: face right and wings out
-      - [ ] Rocks scene: top of head
-      - [ ] Hunting scene: same flying pic; face direction of movement.
     - [x] Bush-spawned mice need to lose weight. Srsly.
     - [x] Variation. Two or more mouse squeaks, mice colours, clouds, trees/bushes, etc.
       - [x] Image variation
@@ -87,7 +84,7 @@ These should take about 15 minutes each to complete. They are not "user-facing s
       - [x] Audio variation
     - [ ] Squirrel's nest scene: add nest and tree (large: close-up)
     - [ ] Owl pellet scene: same as above, and shrink owl slightly
-    - [ ] Owl pellet scene: fix owl cough positioning
+    - [x] Owl pellet scene: fix owl cough positioning
     - [ ] Final scene: trees, silhouette, sunrise background
     - [ ] First scene: background/text are jarring.
     - [ ] Proper backgrounds.
