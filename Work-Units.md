@@ -120,4 +120,4 @@ These should take about 15 minutes each to complete. They are not "user-facing s
   - [ ] See if there's a way to get iOS done. Can someone else help?
 
 # Next abook
-- [ ] Read Shaun Tan's "Rules of Summer," and start the next book: Rabia's Robots
+- [ ] Read Shaun Tan's "Rules of Summer," and start the next book: Rabia's Robots. Or, suratal feel.
